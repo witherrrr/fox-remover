@@ -1,0 +1,242 @@
+(footprint "OSC_ETXO-H33CL-125.000"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -0.652428 -2.158059 0)
+		(layer "F.SilkS")
+		(uuid "e250efe7-3b63-46db-829a-1c1ee27303c5")
+		(effects
+			(font
+				(size 0.395179 0.395179)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "OSC_ETXO-H33CL-125.000"
+		(at 3.658992 2.105174 0)
+		(layer "F.Fab")
+		(uuid "dd978c37-87d4-4cec-9823-bcf68b4d7ad8")
+		(effects
+			(font
+				(size 0.394671 0.394671)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4c894b87-a4b6-4326-9aa7-244062d722d5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d3ceae32-89cb-44f8-8160-98a065528f60")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_circle
+		(center -2.3 0.775)
+		(end -2.2 0.775)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "308abb4d-ffc9-400d-930b-224f1ce71d51")
+	)
+	(fp_line
+		(start -1.905 -1.605)
+		(end -1.905 1.605)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a3a9a42f-1d7e-471b-aa2e-83cd43a45a7b")
+	)
+	(fp_line
+		(start -1.905 1.605)
+		(end 1.905 1.605)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e210ff30-9e1b-423c-b3c0-38b4bb5ff062")
+	)
+	(fp_line
+		(start 1.905 -1.605)
+		(end -1.905 -1.605)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b0c815c1-1e05-46ba-aec8-4d2c33980914")
+	)
+	(fp_line
+		(start 1.905 1.605)
+		(end 1.905 -1.605)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1096dba1-9df1-4eec-b02b-052fc68a0961")
+	)
+	(fp_line
+		(start -1.6 -1.25)
+		(end -1.6 1.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "769ed821-74f5-461d-9c0d-1dd4c049a6b6")
+	)
+	(fp_line
+		(start -1.6 1.25)
+		(end 1.6 1.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "45d09c22-93a9-49d4-ab0d-3e190bcd4c3c")
+	)
+	(fp_line
+		(start 1.6 -1.25)
+		(end -1.6 -1.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "712c9cee-8833-45e2-ae3c-7307f34cf06f")
+	)
+	(fp_line
+		(start 1.6 1.25)
+		(end 1.6 -1.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bc98f98f-d36b-42db-9565-ae4ccc79e6c1")
+	)
+	(fp_circle
+		(center -2.3 0.775)
+		(end -2.2 0.775)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "0591d28a-6ec7-4170-b62d-4183a88081f1")
+	)
+	(pad "1" smd rect
+		(at -1.28 0.8)
+		(size 0.75 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "f8ec067e-464c-40a7-ba3f-f808cc655bdd")
+	)
+	(pad "2" smd rect
+		(at 0 1.015)
+		(size 0.75 0.68)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "3732889d-19ed-49dc-ab1b-1a8498f57d86")
+	)
+	(pad "3" smd rect
+		(at 1.28 0.8)
+		(size 0.75 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "1878a6ac-c29e-49ee-9b94-a0ae4fa87d19")
+	)
+	(pad "4" smd rect
+		(at 1.28 -0.8)
+		(size 0.75 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "d7b3a70b-df3f-4fef-b426-7c7d6c73ed57")
+	)
+	(pad "5" smd rect
+		(at 0 -1.015)
+		(size 0.75 0.68)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "e36ed149-f1aa-4322-9afa-2a9e67e262ad")
+	)
+	(pad "6" smd rect
+		(at -1.28 -0.8)
+		(size 0.75 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "ff3f757c-f8a5-4a4f-badd-e9608fa09256")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "f50e9b66-8a11-49c3-985b-aa48edda6cf9")
+		(hatch full 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.01)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy -0.906877 -0.675) (xy 0.905 -0.675) (xy 0.905 0.6764) (xy -0.906877 0.6764)
+			)
+		)
+	)
+	(embedded_fonts no)
+
+	(model "${KIPRJMOD}/Snapeda.3dshapes/ETXO-H33CL-125.000.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
